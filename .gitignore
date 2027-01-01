@@ -1,0 +1,14 @@
+.build/
+*.app/
+.DS_Store
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.log
+*.ticket
+Logs/
+*.p12
+*.pem
+*.key
