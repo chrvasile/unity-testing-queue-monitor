@@ -70,3 +70,7 @@ Use a trusted local checkout and runner. Queue Monitor reads the file paths in t
 Claude and Codex are optional. The viewer uses local Claude session metadata or a Codex worktree’s `codex-thread.json` to build links. It does not read chat transcripts. Shared Codex worktrees link to their owning thread. Clicking a link opens the corresponding desktop app. If a link is unavailable, the row stays read-only. Icons come from the installed apps, with a flask as the fallback.
 
 When reporting a problem, use fictional ticket data. Branch names, paths, logs, screenshots, and conversation links can reveal private project details.
+
+## License
+
+Queue Monitor is available under the [MIT License](LICENSE).
